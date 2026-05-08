@@ -1,2 +1,2 @@
 # policy-sphere-frontend-react-main
-This frontend of insurance policy project.
+This is the frontend of insurance policy management project.
